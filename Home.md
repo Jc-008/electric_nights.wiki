@@ -2,7 +2,7 @@ Welcome to the electric_nights wiki!
 
 Electric Nights, is a Eventbrite clone that allow users to view and register to join electronic dance music events in the metro New York City area and its surrounding areas.
 
-## [Feature List]()
+## [Feature List](https://github.com/Jc-008/electric_nights/wiki/Feature-list)
 
 List of features needed for the minimum viable product, MVP
 
