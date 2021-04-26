@@ -19,6 +19,8 @@
 | hashedPassword| string    | not null, unique          |
 
 
+
+
 ## `User-to-events`
 
 | column name | data type | details               |
@@ -30,6 +32,8 @@
 
 - `userId      ` references `User` table
 - `eventId     ` references `Event` table
+
+
 
 ## `Event`
 
@@ -48,6 +52,8 @@
 
 
 - `categoryId  ` references `Category` table
+
+
 
 ## `category`
 
