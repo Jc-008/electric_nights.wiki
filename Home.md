@@ -7,7 +7,7 @@ Electric Nights, is a Eventbrite clone that allow users to view and register to 
 List of features needed for the minimum viable product, MVP
 
 
-## [Database Schema]()
+## [Database Schema](https://github.com/Jc-008/electric_nights/wiki/Database-Schema)
 
 Schema of the PostgresQL database
 
