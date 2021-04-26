@@ -1,1 +1,21 @@
 Welcome to the electric_nights wiki!
+
+Electric Nights, is a Eventbrite clone that allow users to view and register to join electronic dance music events in the metro New York City area and its surrounding areas.
+
+## [Feature List]()
+
+List of features needed for the minimum viable product, MVP
+
+
+## [Database Schema]()
+
+Schema of the PostgresQL database
+
+## [API Documentation]
+
+API routes that return JSON and that will be used by the frontend routes for
+accessing the database from the backend
+
+## [Frontend Routes]
+
+Routes that return an HTML page that the user can interact with
