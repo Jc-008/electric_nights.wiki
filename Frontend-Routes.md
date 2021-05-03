@@ -2,4 +2,4 @@
 - Main / Landing page: '/' 
 - Event page:'/event/:id'
 - Profile page:'/Profile' (future implementation)
-- Search: '/search'
+- Search: '/api/search'
